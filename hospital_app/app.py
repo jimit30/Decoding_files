@@ -9,7 +9,7 @@ def get_db():
 
 def init_db():
     db = get_db()
-    cur = db.cursor()
+    cur = db.cursor() 
 
     cur.execute("""
     CREATE TABLE IF NOT EXISTS doctors (
@@ -41,7 +41,7 @@ def init_db():
         doctors = [
             ("Dr. Sharma",),
             ("Dr. Mehta",),
-            ("Dr. Singh",),
+            ("Dr. oza",),
             ("Dr. Patel",)
         ]
         cur.executemany("INSERT INTO doctors (name) VALUES (?)", doctors)
@@ -113,3 +113,4 @@ def chart():
 if __name__ == "__main__":
     init_db()
     app.run(debug=True)
+ 
