@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Hospital Appointment System</h1>
+    <nav>
+        <a href="/">Appointments</a>
+        <a href="/chart">Analytics</a>
+    </nav>
+</header>
+
+<div class="container">
+
+{% for slot in slots %}
+<div class="card fade-in">
+    <h3>{{ slot[1] }}</h3>
+    <p>📅 {{ slot[2] }}</p>
+    <p>⏰ {{ slot[3] }}</p>
+
+    <form method="POST" action="/book">
+        <input type="hidden" name="slot_id" value="{{ slot[0] }}">
+        <button type="submit">Book Appointment</button>
+    </form>
+</div>
+{% endfor %}
+
+{% if not slots %}
+<p>No slots available at the moment.</p>
+{% endif %}
+
+<a class="link" href="/chart">📊 View Weekly Appointment Analysis</a>
+
+</div>
+
+</body>
+</html>

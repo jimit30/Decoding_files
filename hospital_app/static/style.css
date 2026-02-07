@@ -1,0 +1,105 @@
+:root {
+    --primary: #2f80ed;
+    --secondary: #56ccf2;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #2d3436;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-weight: 600;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+nav a:hover {
+    opacity: 1;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* ---------- CARD ---------- */
+.card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+    background: var(--primary);
+    border: none;
+    padding: 10px 16px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #1c6ed5;
+    transform: scale(1.04);
+}
+
+/* ---------- FOOTER LINKS ---------- */
+.link {
+    margin-top: 25px;
+    display: inline-block;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--primary);
+}
